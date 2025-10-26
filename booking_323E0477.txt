@@ -1,0 +1,10 @@
+========== Booking Confirmation ==========
+Booking ID: 323E0477
+Name: ankit raj
+Destination: Puri
+Stay: 2003-01-01 to 2025-01-27
+Hotel: Temple View Inn
+Transport: AC Car (one-way)
+Total Paid: Rs 14513100.00
+Thank you for booking with Explore Odisha!
+===========================================
